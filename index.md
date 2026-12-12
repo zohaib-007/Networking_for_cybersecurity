@@ -347,7 +347,7 @@ Let's suppose we want to access the example.com website for the first time; then
  Suppose you want to access example.com. When you type the name of the site, the DNS resolver takes your query and forwards it to the Root Server. The root server further starts to read the query from right to left, which means the .com gives the direction or address to the Root Server to the next destination, which is the **Top-Level Domain**. Here, the tasks are divided according to the top-level domains. Like .com, .edu, and .pk are top-level domains, for each, a query takes place in a different box where the .com is present; similarly for .edu and so on.  After this, the top-level domain reads the query and sends it to the Authoritative Server, which holds the real IP address. This gives the real IP address back to the top-level domain; the top-level domain gives this IP address back to the root server; the root server gives the IP back to the DNS resolver; and finally, the DNS resolver gives this IP back to us.
 
 <p align="center">
-  <img src="screenshots/recurcive.png" alt="DNS Working (Recurcive Method)" width="800">
+  <img src="screenshots/recursive.png" alt="DNS Working (Recurcive Method)" width="800">
 </p>
 
 2.	**Repetitive (iterative) method:** 
