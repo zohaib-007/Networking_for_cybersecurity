@@ -93,7 +93,7 @@ The seven layers are:
 4\. **Transport Layer:** When everything is ready, we need to transport the data or request. The transport layer decides the reliable delivery path and breaks data into packets for safe and faster delivery. This layer also controls the flow of data, error checking and retransmission, and packet assembly. This layer uses two important protocols: **TCP** (Transmission Control Protocol) and UDP (User Datagram Protocol). **TCP** is more reliable than **UDP** because it ensures the data is safe and sent without errors or loss of packets, but it is slower than **UDP**. **UDP** just provides us with fast speed and doesn't care about errors in data, loss of packets, etc. **UDP** is mostly used in live streaming and video calling.
 
    <p align="center">
-  <img src="OSI_model.png" alt="How OSI model process data">
+  <img src="screenshots/OSI_model.png" alt="How OSI model process data">
 </p>
    
 3\. **Network layer:** This is where the data's logical addresses (IP addresses) are assigned to the data for exact distinction. It also handles the best routes for data. The IPv4, IPv6, ARP, and BGP protocols are used in this layer.
@@ -103,7 +103,7 @@ The seven layers are:
 1\. **Physical layer:** Now, it is time to transfer the raw bit stream of data over the physical media. The data is ready to travel through the physical transmission methods. Here, data conversion is also performed: if the transmission medium is a wire, then the data is converted into electrical signals; for WI-FI and fibre optic, the data is converted into waves and light signals.
 
 <p align="center">
-  <img src="Camp_OSI&TCPIP.png" alt="Camparison between OSI and TCP/IP model">
+  <img src="screenshots/Camp_OSI&TCPIP.png" alt="Camparison between OSI and TCP/IP model">
 </p>
 
 ## 2. TCP/IP model:
@@ -163,7 +163,7 @@ Suppose you want to send the same type of data to all the host devices in a netw
 
 
 <p align="center">
-  <img src="Broad%20cast%20address.jpg" alt="The broadcast address">
+  <img src="screenshots/Broad%20cast%20address.jpg" alt="The broadcast address">
 </p>
 
 The other thing is when a device is lost on a network; suppose a device is trying to find a printer on a network. Now, this is not going to each IP to find out the printer's **IP**. This device normally sends a request to the broadcast address, and the broadcast address shouts out for the printer on the whole network. After this, the printer gives a sign of its presence and shares the IP address with the broadcast address. Lastly, the broadcast address replies to our request by sending us the location or address of the printer on the network.
@@ -235,7 +235,7 @@ This is the hidden part of an **IP address**. Need for a subnet mask because our
 The CIDR stands for Classless Inter-Domain Routing. We need this **CIDR notation** because writing a subnet mask after an IP address is not good practice. This method converts a whole subnet mask in binary to a single- or double-digit form. Like in previous examples for a subnet mask **255.255.255.0**, when we convert it into binary form, this becomes **11111111.11111111.11111111. 00000000.** So we see this is too long for practical writing. So, the CIDR notation gives us a method to count only 1s in a binary string. As if we count the 1s in the previous binary form subnet mask, which is **24**, we write this number with an IP address that tells us the IP of a host as well as its range or size. Like the IP address 198.168.1.50/24, the last digits 24 are the size of a network.
 
 <p align="center">
-  <img src="common subnet mask table.png" alt="Common subnet mask examples">
+  <img src="screenshots/common subnet mask table.png" alt="Common subnet mask examples">
 </p>
 
 # Sub-netting:
@@ -307,7 +307,7 @@ These are sets of rules and regulations used by a port that can send and receive
 the IP address, we use the DNS (phone book), and so on.
 
 <p align="center">
-  <img src="protocols2.png" alt="Common Protocols" width="500">
+  <img src="screenshots/protocols2.png" alt="Common Protocols" width="500">
 </p>
 
 These protocols are responsible for reliable and secure data movement by checking for errors, lost packets, retransmission, and ordering the data.
@@ -347,7 +347,7 @@ Let's suppose we want to access the example.com website for the first time; then
  Suppose you want to access example.com. When you type the name of the site, the DNS resolver takes your query and forwards it to the Root Server. The root server further starts to read the query from right to left, which means the .com gives the direction or address to the Root Server to the next destination, which is the **Top-Level Domain**. Here, the tasks are divided according to the top-level domains. Like .com, .edu, and .pk are top-level domains, for each, a query takes place in a different box where the .com is present; similarly for .edu and so on.  After this, the top-level domain reads the query and sends it to the Authoritative Server, which holds the real IP address. This gives the real IP address back to the top-level domain; the top-level domain gives this IP address back to the root server; the root server gives the IP back to the DNS resolver; and finally, the DNS resolver gives this IP back to us.
 
 <p align="center">
-  <img src="recurcive.png" alt="DNS Working (Recurcive Method)" width="800">
+  <img src="screenshots/recurcive.png" alt="DNS Working (Recurcive Method)" width="800">
 </p>
 
 2.	**Repetitive (iterative) method:** 
@@ -356,7 +356,7 @@ This means that in the iterative method, the whole query is handled by a DNS res
 **The diagram will be:**
 
 <p align="center">
-  <img src="Repetitive.jpg" alt="Common Protocols" width="500" >
+  <img src="screenshots/Repetitive.jpg" alt="Common Protocols" width="500" >
 </p>
 
 # Routing:
@@ -406,7 +406,7 @@ EGP is used when we want to connect two different large networks. This is mainly
      **BGP** stands for Border Gateway Protocol. This is a very powerful protocol used to connect different large companies' networks. It      uses special technologies to handle millions of routes at the same time. The main reason behind the only protocol used to connect         huge networks is that, it is very important while connecting different large network, to speak the same language, when the protocol       is different we get trouble to make communications.
 
 <p align="center">
-  <img src="BGP.png" alt="Routing">
+  <img src="screenshots/BGP.png" alt="Routing">
 </p>
 
 
@@ -664,7 +664,7 @@ This is the most common type of firewall at **layer 3** (OSI model) and is also 
 **Suppose:**
 
 <p align="center">
-  <img src="firewal_rules.jpg" alt="Firewall rules">
+  <img src="screenshots/firewal_rules.jpg" alt="Firewall rules">
 </p>
 
 The word **Drop** means to reject the packet without sending the signal to the user, and **Deny** or reject means to reject the packet and also inform the user with an error message. 
